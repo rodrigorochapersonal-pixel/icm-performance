@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Nunca versionar credenciais reais
+.streamlit/secrets.toml
